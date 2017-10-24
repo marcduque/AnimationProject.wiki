@@ -1,4 +1,6 @@
-# HISTORIA PROYECTO ANIMACIÓN
+# WIKI PROYECTO ANIMACIÓN
+
+## HISTORIA PROYECTO ANIMACIÓN
 Se presenta la habitación de una niña, haciendo especial atención a sus dibujos, que se encuentran enganchados por la pared. En ellos se puede ver una princesa dibujada con una corona dorada y un vestido rosa, e incluso, en algunos se encuentra la niña junto a la princesa. 
 Se enfoca el suelo, donde hay un libro abierto, en el cual están dibujadas una mariposa azul y la princesa, que corre y salta enérgicamente detrás del animalito por un camino lleno de árboles. De repente, la mariposa desaparece y la niña se da cuenta de que hay una grieta. Muy decidida, se acerca a la grieta y también desaparece. 
 La cámara se aleja hasta abarcar toda la habitación. Aparece un destello blanco que ilumina toda la sala; al desaparecer, se encuentra la princesa de pie, al lado del libro. Se mira muy confundida, ya que ahora es de carne y hueso. Se percata de que la mariposa también se halla en la habitación, sobre un libro en lo alto de una estantería. Intenta alcanzarla saltando y apoyándose sobre algunos objetos como una silla y el escritorio. En su intento de atraparla tira libros, peluches y otros objetos al suelo. Se cae de la silla y se golpea el culo contra el suelo. Cuando va a levantarse, se da cuenta de que la mariposa está volando hacia ella. La princesa extiende su dedo índice, y la mariposa se posa. 
