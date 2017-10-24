@@ -5,11 +5,13 @@ Se presenta la habitación de una niña. Mostrando los elementos que la componen
 2. INT. LIBRO, HABITACIÓN DE UNA NIÑA – DÍA
 
 Se observa un libro abierto encima de la mesa, donde se puede ver el dibujo de una princesa, con un vestido rosa y una corona, y el de una mariposa de color azul, hecho por la niña.
+
 De repente la PRINCESA (8) empieza a correr detrás de la MARIPOSA. Hasta que la mariposa desaparece al entrar en una grieta dibujada en la página del libro. La princesa rápidamente salta detrás de ella y también atraviesa la grieta.
 
 3. INT. HABITACIÓN DE UNA NIÑA, CASA FAMILIAR – DÍA
 
 El libro se empieza a iluminar y la PRINCESA sale de él.
+
 La princesa mira la habitación con cara de sorpresa y de confusión al reconocerse en algunos dibujos que hay colgados en la pared. 
 
 PRINCESA:
@@ -24,6 +26,7 @@ PRINCESA:
 "¡Mariposa, ven conmigo!"
 
 Entonces decide coger la silla que está situada detrás de ella, justo en frente del escritorio.
+
 Al cogerla y apoyarla al lado de la librería decide subirse encima y seguir intentando coger a la mariposa mientras murmura.
 
 PRINCESA:
@@ -37,6 +40,7 @@ PRINCESA:
 "Aix… Vaya golpe."
 
 Al momento de caer al suelo la princesa mira hacia arriba y observa como la mariposa empieza a volar hacia ella. La princesa con cara de curiosidad extiende su dedo índice y la mariposa se posa. La princesa con cara de alegría sonríe.
+
 De repente, se escucha la voz de una madre y la de una niña.
 
 MADRE (36)
@@ -48,8 +52,11 @@ NIÑA (8)
 "¡Vale, mamá!"
 
 La princesa con cara de inquietud se queda inmóvil mientras sostiene la mariposa.
+
 Se empiezan a escuchar pasos de la niña y la puerta se empieza a abrir y se puede observar la sombra de la niña.
+
 A continuación, se ve la habitación, pero la princesa no está. En su lugar se pueden observar pequeñas partículas de luz que caen lentamente.
+
 La niña en ese momento grita.
 
 NIÑA:
