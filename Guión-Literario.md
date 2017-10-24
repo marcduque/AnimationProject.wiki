@@ -14,37 +14,38 @@ La princesa mira la habitación con cara de sorpresa y de confusión al reconoce
 
 PRINCESA:
 
-¡¿Pero… si soy yo?!
+"¡¿Pero… si soy yo?!"
 
-En ese momento levanta la cabeza y observa a la MARIPOSA, que está posada encima de la librería.
+En ese > momento levanta la cabeza y observa a la MARIPOSA, que está posada encima de la librería.
 La princesa rápidamente se gira e intenta cogerla dando saltos, pero no llega. Mientras, la llama con voz dulce.
 
 PRINCESA:
 
-¡Mariposa, ven conmigo!
+"¡Mariposa, ven conmigo!"
 
 Entonces decide coger la silla que está situada detrás de ella, justo en frente del escritorio.
 Al cogerla y apoyarla al lado de la librería decide subirse encima y seguir intentando coger a la mariposa mientras murmura.
 
 PRINCESA:
 
-Casi te tengo.
+"Casi te tengo."
 
 Pero de repente se resbala y cae de la silla.
+
 PRINCESA:
 
-Aix… Vaya golpe.
+"Aix… Vaya golpe."
 
 Al momento de caer al suelo la princesa mira hacia arriba y observa como la mariposa empieza a volar hacia ella. La princesa con cara de curiosidad extiende su dedo índice y la mariposa se posa. La princesa con cara de alegría sonríe.
 De repente, se escucha la voz de una madre y la de una niña.
 
 MADRE (36)
 
-Hija, ve a tu habitación a hacer los deberes.
+"Hija, ve a tu habitación a hacer los deberes."
 
 NIÑA (8)
 
-¡Vale, mamá!
+"¡Vale, mamá!"
 
 La princesa con cara de inquietud se queda inmóvil mientras sostiene la mariposa.
 Se empiezan a escuchar pasos de la niña y la puerta se empieza a abrir y se puede observar la sombra de la niña.
@@ -53,7 +54,7 @@ La niña en ese momento grita.
 
 NIÑA:
 
-¡¡¡Mamá!!!
+"¡¡¡Mamá!!!"
 
 Poco a poco las partículas caen y se observa el libro cerrado, donde se encuentran la princesa y la mariposa en la portada. En ese instante la princesa guiña el ojo mientras está sonriendo.
 
