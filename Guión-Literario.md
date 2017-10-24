@@ -4,9 +4,11 @@ TÍTULO DEL GUIÓN.
 
 Se presenta la habitación de una niña. Mostrando los elementos que la componen y haciendo bastante énfasis en fotografías y dibujos colgados en la pared, en los cuales hay dibujada una princesa.
 2. INT. LIBRO, HABITACIÓN DE UNA NIÑA – DÍA
+
 Se observa un libro abierto encima de la mesa, donde se puede ver el dibujo de una princesa, con un vestido rosa y una corona, y el de una mariposa de color azul, hecho por la niña.
 De repente la PRINCESA (8) empieza a correr detrás de la MARIPOSA. Hasta que la mariposa desaparece al entrar en una grieta dibujada en la página del libro. La princesa rápidamente salta detrás de ella y también atraviesa la grieta.
 3. INT. HABITACIÓN DE UNA NIÑA, CASA FAMILIAR – DÍA
+
 El libro se empieza a iluminar y la PRINCESA sale de él.
 La princesa mira la habitación con cara de sorpresa y de confusión al reconocerse en algunos dibujos que hay colgados en la pared. 
 PRINCESA:
@@ -35,5 +37,6 @@ La niña en ese momento grita.
 NIÑA:
 ¡¡¡Mamá!!!
 Poco a poco las partículas caen y se observa el libro cerrado, donde se encuentran la princesa y la mariposa en la portada. En ese instante la princesa guiña el ojo mientras está sonriendo.
+
 FUNDIDO A NEGRO
 FIN
