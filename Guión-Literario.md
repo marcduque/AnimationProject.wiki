@@ -1,7 +1,3 @@
-TÍTULO DEL GUIÓN.
-***
-
-
 1. INT. HABITACIÓN DE UNA NIÑA, CASA FAMILIAR – DÍA
 
 Se presenta la habitación de una niña. Mostrando los elementos que la componen y haciendo bastante énfasis en fotografías y dibujos colgados en la pared, en los cuales hay dibujada una princesa.
