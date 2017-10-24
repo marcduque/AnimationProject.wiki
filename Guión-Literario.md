@@ -39,7 +39,7 @@ Pero de repente se resbala y cae de la silla.
 
 "Aix… Vaya golpe."
 
-Al momento de caer al suelo la princesa mira hacia arriba y observa como la mariposa empieza a volar hacia ella. La princesa con cara de curiosidad extiende su dedo índice y la mariposa se posa. La princesa con cara de alegría sonríe.
+Al momento de caer al suelo la princesa mira hacia arriba y observa como la mariposa empieza a volar hacia ella. La princesa con cara de curiosidad extiende su dedo índice y la mariposa se posa. En ese momento la princesa con cara de alegría sonríe.
 
 De repente, se escucha la voz de una MADRE(36) y la de una NIÑA(8).
 
