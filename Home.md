@@ -1,10 +1,10 @@
 # Índice
 
-* Sinopsis
+* [Sinopsis](https://github.com/marcduque/AnimationProject/wiki#sinopsis)
 
-* Historia
+* [Historia](https://github.com/marcduque/AnimationProject/wiki#historia)
 
-* Guión literario
+* [Guión literario](https://github.com/marcduque/AnimationProject/wiki#gui%C3%B3n-literario)
 
 * Guión técnico
 
