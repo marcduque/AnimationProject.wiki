@@ -12,13 +12,17 @@
 
 * [Referencias](https://github.com/marcduque/AnimationProject/wiki#referencias)
 
-* [Diseño de personaje](https://github.com/marcduque/AnimationProject/wiki#historia)
+* [Diseño de personaje](https://github.com/marcduque/AnimationProject/wiki#dise%C3%B1o-de-personaje)
 ***
 
 
 # Sinopsis
 
+
+
 # Historia
+
+
 
 # Guión literario
 
@@ -92,12 +96,22 @@ Poco a poco las partículas caen y se observa el libro cerrado, donde se encuent
 _FUNDIDO A NEGRO_
 
 **FIN**
+
+Volver al índice
 ***
 
 # Guión técnico
 
+
+
 # Storyboard
+
+
 
 # Referencias
 
+
+
 # Diseño de personaje
+
+
