@@ -17,7 +17,6 @@
 
 # Sinopsis
 
-
 **[Volver al índice](https://github.com/marcduque/AnimationProject/wiki#%C3%8Dndice)**
 ***
 
@@ -112,12 +111,10 @@ _FUNDIDO A NEGRO_
 
 # Guión técnico
 
-
 **[Volver al índice](https://github.com/marcduque/AnimationProject/wiki#%C3%8Dndice)**
 ***
 
 # Storyboard
-
 
 **[Volver al índice](https://github.com/marcduque/AnimationProject/wiki#%C3%8Dndice)**
 ***
@@ -136,7 +133,6 @@ _FUNDIDO A NEGRO_
 ***
 
 # Diseño de personaje
-
 
 **[Volver al índice](https://github.com/marcduque/AnimationProject/wiki#%C3%8Dndice)**
 ***
