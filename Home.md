@@ -17,6 +17,8 @@
 
 # Sinopsis
 
+Emily, una niña soñadora, crea su propio mundo en su cuaderno. Sophie, la princesa de ese reino y su mejor amiga imaginaria
+
 **[Volver al índice](https://github.com/marcduque/AnimationProject/wiki#%C3%8Dndice)**
 ***
 
