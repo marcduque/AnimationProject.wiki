@@ -1,6 +1,6 @@
 # Índice
 
-* [Sinopsis](https://github.com/marcduque/AnimationProject/wiki#sinopsis)
+* [Sinopsis](https://github.com/marcduque/AnimationProject/wiki/Referencias)
 
 * [Historia](https://github.com/marcduque/AnimationProject/wiki#historia)
 
