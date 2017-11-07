@@ -1,10 +1,3 @@
-# Sinopsis
-
-Emily, una niña soñadora, crea su propio mundo en su cuaderno: un reino y su princesa, Sophie. Con la habitación repleta de dibujos de Sophie, la convierte en su mejor amiga imaginaria. ¿Pero quién dice que nuestros sueños no pueden hacerse realidad?
-
-**[Volver al índice](https://github.com/marcduque/AnimationProject/wiki#%C3%8Dndice)**
-***
-
 # Historia
 
 Se presenta la habitación de una niña, haciendo especial atención a sus dibujos, que se encuentran enganchados por la pared. En ellos se puede ver una princesa dibujada con una corona dorada y un vestido rosa, e incluso, en algunos se encuentra la niña junto a la princesa.
