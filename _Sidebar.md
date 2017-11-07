@@ -2,8 +2,6 @@
 
 * [Home](https://github.com/marcduque/AnimationProject/wiki)
 
-* [Sinopsis](https://github.com/marcduque/AnimationProject/wiki/Sinopsis)
-
 * [Historia](https://github.com/marcduque/AnimationProject/wiki/Historia)
 
 * [Guión literario](https://github.com/marcduque/AnimationProject/wiki/Gui%C3%B3n-literario)
