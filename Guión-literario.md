@@ -12,13 +12,22 @@ De repente la PRINCESA (8) empieza a correr detrás de la MARIPOSA. Hasta que la
 
 El libro se empieza a iluminar y la PRINCESA sale de él.
 
+**PRINCESA:**
+
+"¿Dónde estoy?"
+
 La princesa mira la habitación con cara de sorpresa y de confusión al reconocerse en algunos dibujos que hay colgados en la pared. 
 
 **PRINCESA:**
 
 "¡¿Pero… si soy yo?!"
 
-En ese > momento levanta la cabeza y observa a la MARIPOSA, que está posada encima de la librería.
+En ese momento levanta la cabeza y observa a la MARIPOSA, que está posada encima de la librería.
+
+**PRINCESA:**
+
+"¡Estás aquí!"
+
 La princesa rápidamente se gira e intenta cogerla dando saltos, pero no llega. Mientras, la llama con voz dulce.
 
 **PRINCESA:**
@@ -26,6 +35,10 @@ La princesa rápidamente se gira e intenta cogerla dando saltos, pero no llega. 
 "¡Mariposa, ven conmigo!"
 
 Entonces decide coger la silla que está situada detrás de ella, justo en frente del escritorio.
+
+**PRINCESA:**
+
+"Ahora sí que te pillaré."
 
 Al cogerla y apoyarla al lado de la librería decide subirse encima y seguir intentando coger a la mariposa mientras murmura.
 
@@ -41,11 +54,15 @@ Pero de repente se resbala y cae de la silla.
 
 Al momento de caer al suelo la princesa mira hacia arriba y observa como la mariposa empieza a volar hacia ella. La princesa con cara de curiosidad extiende su dedo índice y la mariposa se posa. En ese momento la princesa con cara de alegría sonríe.
 
+**PRINCESA:**
+
+"¡Por fin!"
+
 De repente, se escucha la voz de una MADRE (36) y la de una NIÑA (8).
 
 **MADRE:**
 
-"Hija, ve a tu habitación a hacer los deberes."
+"Emily, ve a tu habitación a hacer los deberes."
 
 **NIÑA:**
 
