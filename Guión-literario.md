@@ -22,7 +22,7 @@ La princesa mira la habitación con cara de sorpresa y de confusión al reconoce
 
 **PRINCESA:**
 
-"¡¿Pero… si soy yo?!"
+"¡Pero… si soy yo!"
 
 En ese momento levanta la cabeza y observa a la MARIPOSA, que está posada encima de la librería.
 
