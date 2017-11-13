@@ -1,7 +1,4 @@
-![](https://github.com/marcduque/AnimationProject/blob/master/Moodboard/moodboard.jpg)
-
-![](https://github.com/marcduque/AnimationProject/blob/master/References/image_05.jpg)
-
-![](https://github.com/marcduque/AnimationProject/blob/master/References/image_06.jpg)
-
-![](https://github.com/marcduque/AnimationProject/blob/master/References/image_04.jpg)
+![](https://github.com/marcduque/AnimationProject/blob/master/WikiResources/Wiki_moodboard/moodboard.png)
+![](https://github.com/marcduque/AnimationProject/blob/master/References/image_05.png)
+![](https://github.com/marcduque/AnimationProject/blob/master/References/image_06.png)
+![](https://github.com/marcduque/AnimationProject/blob/master/References/image_04.png)
