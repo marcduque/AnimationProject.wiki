@@ -9,5 +9,5 @@
 ![](https://github.com/marcduque/AnimationProject/blob/master/WikiResources/Wiki_storyboard/image_09.png)
 ![](https://github.com/marcduque/AnimationProject/blob/master/WikiResources/Wiki_storyboard/image_10.png)
 ![](https://github.com/marcduque/AnimationProject/blob/master/WikiResources/Wiki_storyboard/image_11.png)
-![](https://github.com/marcduque/AnimationProject/blob/master/WikiResources/Wiki_storyboard/image_13.png)
+![](https://github.com/marcduque/AnimationProject/blob/master/WikiResources/Wiki_storyboard/image_12.png)
 ![](https://github.com/marcduque/AnimationProject/blob/master/WikiResources/Wiki_storyboard/image_13.png)
