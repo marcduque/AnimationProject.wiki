@@ -16,13 +16,13 @@ Emily, una niña soñadora, crea su propio mundo en su cuaderno: un reino y su p
 
 ### CONTACT
 
-![](https://github.com/marcduque/AnimationProject/blob/master/WikiResources/Wiki_logo/logo.png)
-
 Email: marcduqueanimation@gmail.com
 
 Website: https://marcduque.wixsite.com/projects
 
 Artstation: https://www.artstation.com/marcduque
+
+![](https://github.com/marcduque/AnimationProject/blob/master/WikiResources/Wiki_logo/logo.png)
 
 ### LICENSE
 
