@@ -3,7 +3,7 @@
 
 ![](https://github.com/marcduque/AnimationProject/blob/master/WikiResources/Wiki_character/concept.png)
 
-### Modelo (en proceso)
+### Modelo 3D (en proceso)
 
 ![](https://github.com/marcduque/AnimationProject/blob/master/WikiResources/Wiki_character/image_01.png)
 ![](https://github.com/marcduque/AnimationProject/blob/master/WikiResources/Wiki_character/image_03.png)
