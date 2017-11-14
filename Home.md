@@ -1,6 +1,6 @@
 # SOME DREAMS BECOME TRUE
 
-![](https://github.com/marcduque/AnimationProject/blob/master/WikiResources/Wiki_logo/logo.png)
+## Marc Duque
 
 ### SINOPSIS
 
@@ -16,7 +16,7 @@ Emily, una niña soñadora, crea su propio mundo en su cuaderno: un reino y su p
 
 ### CONTACT
 
-### Marc Duque
+![](https://github.com/marcduque/AnimationProject/blob/master/WikiResources/Wiki_logo/logo.png)
 
 Email: marcduqueanimation@gmail.com
 
