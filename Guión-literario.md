@@ -6,7 +6,7 @@ Se presenta la habitación de una niña. Mostrando los elementos que la componen
 
 #### 2. INT. LIBRO, HABITACIÓN DE UNA NIÑA – DÍA
 
-Se observa un libro abierto encima de la mesa, donde se puede ver el dibujo de una princesa, con un vestido rosa y una corona, y el de una mariposa de color azul, hecho por la niña.
+Se observa un libro abierto encima de la mesa, donde se puede ver el dibujo de una princesa, con un vestido azul y una corona, y el de una mariposa de color azul, hecho por la niña.
 
 De repente la PRINCESA (8) empieza a correr detrás de la MARIPOSA. Hasta que la mariposa desaparece al entrar en una grieta dibujada en la página del libro. La princesa rápidamente salta detrás de ella y también atraviesa la grieta.
 
