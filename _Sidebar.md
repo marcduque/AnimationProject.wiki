@@ -11,5 +11,3 @@
 * [Storyboard](https://github.com/marcduque/AnimationProject/wiki/Storyboard)
 
 * [Referencias](https://github.com/marcduque/AnimationProject/wiki/Referencias)
-
-* [Diseño de personaje](https://github.com/marcduque/AnimationProject/wiki/Dise%C3%B1o-de-personaje)
