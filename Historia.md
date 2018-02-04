@@ -1,4 +1,4 @@
-Se presenta la habitación de una niña, haciendo especial atención a sus dibujos, que se encuentran enganchados por la pared. En ellos se puede ver una princesa dibujada con una corona dorada y un vestido rosa, e incluso, en algunos se encuentra la niña junto a la princesa.
+Se presenta la habitación de una niña, haciendo especial atención a sus dibujos, que se encuentran enganchados por la pared. En ellos se puede ver una princesa dibujada con una corona dorada y un vestido azul, e incluso, en algunos se encuentra la niña junto a la princesa.
 
 Encima de la mesa hay un libro abierto, en el cual están dibujadas una mariposa azul y la princesa, que corre y salta enérgicamente detrás del animalito por un camino lleno de árboles. De repente, la mariposa desaparece y la niña se da cuenta de que hay una grieta. Muy decidida, se acerca a la grieta y también desaparece. 
 
